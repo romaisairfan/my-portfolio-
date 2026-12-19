@@ -17,7 +17,7 @@ function Home() {
                               </div>
                         </nav>
                         <h3 className="main-name">ROMESA IRFAN</h3>
-                        <p className="intro">SOFTWARE ENGINEER, FRONT END & DJANGO DEVELOPER.</p>
+                        <p className="intro">AI / ML DEVELOPER & FRONTEND ENGINEER.</p>
                         <p className="feature">AS FEATURED IN</p>
                         <p className="featured">Upwork linkedin</p>
                   </div>

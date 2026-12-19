@@ -1,5 +1,5 @@
 import { FaCode } from "react-icons/fa";
-import { SiReact, SiDjango } from "react-icons/si";
+import { SiReact, SiPython } from "react-icons/si";
 
 function Expertise() {
     return (
@@ -29,13 +29,13 @@ function Expertise() {
 
                 <div className="expertise-card">
                     <div className="card-header">
-                        <SiDjango className="icon" />
-                        <h2>Django Developer</h2>
+                        <SiPython className="icon" />
+                        <h2>AI / ML Development</h2>
                     </div>
                     <p>
-                        Experienced in Python and Django for building robust backends, with a strong foundation in C++ and web development.
-                        Skilled in crafting responsive frontends and managing databases using SQL.
-                        I enjoy building scalable web applications and writing clean, maintainable code.
+                        Building intelligent applications with Python, machine learning, RAG pipelines,
+                        embeddings, and language models. I focus on turning data and AI models into
+                        practical, accessible products.
                     </p>
                 </div>
 

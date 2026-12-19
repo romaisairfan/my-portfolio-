@@ -6,7 +6,7 @@ function Experience() {
             </div>
             <div className="box">
                 <div className="experience-para">
-                    <p>I am a passionate Frontend Web Developer with a strong foundation in building modern, responsive, and user-friendly web applications. My expertise lies in HTML, CSS, JavaScript, React, and Next.js, along with a keen eye for clean design and smooth user experiences. Although I don’t yet have professional industry experience, I have worked on multiple projects that showcase my ability to transform ideas into functional and visually appealing interfaces. I am continuously learning, exploring new technologies, and striving to write clean, efficient, and scalable code. My goal is to craft digital experiences that not only look great but also deliver real value to users.</p>
+                    <p>I am an AI/ML and frontend developer focused on building intelligent, responsive, and user-friendly digital experiences. My work spans React, Python, machine learning, RAG systems, and modern frontend technologies. I combine clean interface design with practical AI solutions, including inventory assistants and AI-powered styling applications. I enjoy turning complex data and models into clear, useful products that deliver real value to users.</p>
                 </div>
             </div>
         </div>
