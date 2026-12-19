@@ -14,7 +14,7 @@ function Education() {
                         <h3>Computer Science</h3>
                         <p>University of Lahore</p>
                     </div>
-                    <strong className="education-grade">3.70 CGPA</strong>
+                    <strong className="education-grade">3.73 CGPA</strong>
                 </article>
 
                 <article className="education-card">
