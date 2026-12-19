@@ -1,21 +1,37 @@
 function Certificate() {
     return (
-        <div>
-            <section id="certificate" className="certificate-section">
-                <h2 className="certificate-heading"> Certificates</h2>
+        <section id="certificate" className="certificate-section">
+            <div className="certificate-heading-wrap">
+                <span className="certificate-label">Selected credentials</span>
+                <h2 className="certificate-heading">Certificates</h2>
+            </div>
 
-                <div className="certificate-card">
+            <div className="certificate-grid">
+                <article className="certificate-card">
+                    <img
+                        src="/my-portfolio-/ibm-generative-ai-certificate.jpeg"
+                        alt="IBM SkillsBuild Completion Certificate for Foundations in Generative AI"
+                    />
                     <div className="certificate-content">
-                        <h3>My First Certificate</h3>
-                        <p>
-                            This was my very first certificate that marked the beginning of my
-                            learning journey. It reminds me how far I’ve come and motivates me
-                            to keep moving forward.
-                        </p>
+                        <span>IBM SkillsBuild</span>
+                        <h3>Foundations in Generative AI</h3>
+                        <p>Completed 5 Aug 2026 · 1 learning hour</p>
                     </div>
-                </div>
-            </section>
-        </div>
+                </article>
+
+                <article className="certificate-card">
+                    <img
+                        src="/my-portfolio-/google-ai-fundamentals-certificate.jpeg"
+                        alt="Google AI Fundamentals course certificate"
+                    />
+                    <div className="certificate-content">
+                        <span>Google · Coursera</span>
+                        <h3>AI Fundamentals</h3>
+                        <p>Course certificate · 14 Aug 2026</p>
+                    </div>
+                </article>
+            </div>
+        </section>
     )
 }
 export default Certificate;

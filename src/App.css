@@ -1,9 +1,32 @@
 @import url('https://fonts.cdnfonts.com/css/ciguatera');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
 
 
 * {
   margin: 0;
   padding: 0;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.name-nav,
+.main-name,
+.intro,
+.expertise-heading,
+.work-heading,
+.project-card-body h3,
+.education-heading,
+.section-title,
+.certificate-heading {
+  font-family: "Manrope", "DM Sans", Arial, sans-serif;
 }
 
 
@@ -583,6 +606,29 @@ html {
   .work-grid {
     grid-template-columns: 1fr;
   }
+
+  .education-section,
+  .certificate-section {
+    padding: 80px 24px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    min-height: 190px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .education-card:last-child {
+    border-bottom: 0;
+  }
+
+  .certificate-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .experience-section {
@@ -634,87 +680,82 @@ html {
 }
 
 .education-section {
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.8),
-      rgba(0, 0, 0, 0.8)),
-    url("https://images.unsplash.com/photo-1702726001096-096efcf640b8?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
   min-height: 100vh;
-  font-family: 'Ciguatera', sans-serif;
+  padding: 110px clamp(24px, 8vw, 120px);
+  background: #101210;
+  color: #f7f8f5;
 }
 
-.education-heading {
-  color: white;
-  font-size: 70px;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  text-align: center;
-  justify-content: center;
-  padding-top: 150px;
+.education-heading-wrap {
+  max-width: 1180px;
+  margin: 0 auto 42px;
 }
 
-
-.education-section {
-  padding: 80px 10%;
+.education-label,
+.certificate-label {
+  display: block;
+  margin-bottom: 8px;
+  color: aquamarine;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .section-title {
-  text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 50px;
-  color: white;
-  animation: fade 1s ease;
-}
-
-.timeline {
-  position: relative;
-  max-width: 800px;
-  margin: auto;
-  padding-left: 20px;
-  border-left: 3px solid #e9eff1;
-}
-
-.timeline-item {
-  margin-bottom: 50px;
-  position: relative;
-  opacity: 0;
-  transform: translateX(-50px);
-  animation: slide 0.8s forwards;
-}
-
-.timeline-content {
-  padding: 15px 20px;
-  background: #1e293b;
-  border-radius: 12px;
-  color: white;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.timeline-content:hover {
-  transform: translateY(-5px) scale(1.02);
-  box-shadow: rgba(56, 189, 248, 0.3);
-}
-
-.timeline-content h3 {
   margin: 0;
-  color: white;
+  font-size: clamp(42px, 6vw, 72px);
+  letter-spacing: -3px;
 }
 
-.year {
-  font-size: 0.9rem;
-  color: #94a3b8;
-  display: block;
-  margin-bottom: 10px;
+.education-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-@keyframes slide {
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.education-card {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.education-card:last-child {
+  border-right: 0;
+}
+
+.education-card-featured {
+  background: rgba(127, 255, 212, 0.055);
+}
+
+.education-year,
+.education-degree {
+  color: #9ba49f;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.education-card h3 {
+  margin: 6px 0 4px;
+  font-size: clamp(20px, 2vw, 29px);
+  letter-spacing: -1px;
+}
+
+.education-card p {
+  color: #adb5b1;
+  line-height: 1.6;
+}
+
+.education-grade {
+  color: aquamarine;
+  font-size: 13px;
 }
 
 @keyframes fade {
@@ -786,61 +827,75 @@ html {
 }
 
 .certificate-section {
-  background: url("https://images.unsplash.com/photo-1667113579462-0a2d6a988c5a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
-  background-size: cover;
-  background-position: center;
-  color: #f8fafc;
-  font-family: "Poppins", sans-serif;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 80px 10%;
-  font-family: 'Ciguatera', sans-serif;
+  padding: 110px clamp(24px, 8vw, 120px);
+  background: #0d0f0e;
+  color: #f8fafc;
 }
 
-
-
+.certificate-heading-wrap {
+  max-width: 1180px;
+  margin: 0 auto 42px;
+}
 
 .certificate-heading {
-  text-align: center;
-  font-size: 3rem;
-  margin-bottom: 40px;
-  color: #f4f4f2;
-  padding-top: 200px;
-  animation: fadesdown 1s ease;
+  margin: 0;
+  color: #f7f8f5;
+  font-size: clamp(42px, 6vw, 72px);
+  letter-spacing: -3px;
+}
+
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
 }
 
 .certificate-card {
-  max-width: 600px;
-  margin: auto;
-  background: #1e293b;
-  border-radius: 16px;
-  padding: 25px;
-  text-align: center;
-  border: 2px solid #fbfbf9;
-  box-shadow: 0 10px 25px rgba(250, 204, 21, 0.2);
-  transform: scale(0.9);
-  opacity: 0;
-  animation: pop 1s forwards ease-out;
-}
-
-.certificate-content h3 {
-  margin: 0 0 10px 0;
-  font-size: 1.8rem;
-  color: #f8f7f5;
-}
-
-.certificate-content p {
-  font-size: 1rem;
-  color: #cbd5e1;
-  line-height: 1.6;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: #151715;
+  transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .certificate-card:hover {
-  transform: scale(1.05) rotate(1deg);
-  box-shadow: 0 15px 30px rgba(250, 204, 21, 0.4);
-  transition: all 0.3s ease;
+  transform: translateY(-5px);
+  border-color: aquamarine;
+}
+
+.certificate-card img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: top;
+  background: #ececec;
+}
+
+.certificate-content h3 {
+  margin: 7px 0 5px;
+  font-size: 1.35rem;
+  color: #f8f7f5;
+}
+
+.certificate-content > span {
+  color: aquamarine;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.certificate-content {
+  padding: 22px;
+}
+
+.certificate-content p {
+  color: #aab2ad;
+  font-size: 13px;
 }
 
 
