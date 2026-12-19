@@ -12,11 +12,24 @@ function Work() {
                         <div className="rag-preview">
                             <div className="rag-preview-sidebar">
                                 <span>Stockwise</span>
+                                <b>New conversation</b>
                                 <i></i><i></i><i></i>
+                                <em>Romesairfan</em>
                             </div>
                             <div className="rag-preview-chat">
-                                <span className="rag-preview-title">Inventory Assistant</span>
-                                <b>How can I help with your inventory?</b>
+                                <div className="rag-preview-topbar">
+                                    <span>Workspace</span>
+                                    <b>Phi-3 · RAG</b>
+                                </div>
+                                <strong>Inventory assistant</strong>
+                                <div className="rag-preview-message">
+                                    <i>AI</i>
+                                    <b>Hi Romaisa! Ask me about stock levels, pricing, suppliers, or reordering.</b>
+                                </div>
+                                <div className="rag-preview-suggestions">
+                                    <span>What needs reordering?</span>
+                                    <span>Check stock levels</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -52,8 +65,15 @@ function Work() {
                                 <span>SenseStyle</span>
                                 <strong>AI</strong>
                             </div>
-                            <div className="style-preview-outfit">
-                                <i></i><i></i><i></i>
+                            <div className="style-preview-app">
+                                <div className="style-preview-nav">
+                                    <span>My Wardrobe</span>
+                                    <i>Outfits</i>
+                                </div>
+                                <b>Discover your style</b>
+                                <div className="style-preview-outfit">
+                                    <i></i><i></i><i></i>
+                                </div>
                             </div>
                         </div>
                     </div>
